@@ -8,8 +8,8 @@ application:
 services:
   nostos:
     # ghcr.io/christian-gennari/nostos:latest
-    # upstream: ghcr.io/christian-gennari/nostos:latest@sha256:39d062a24a3a6e68a6382e4eb745551a25c54a164c9095fcea3c0ef154ceb263
-    image: ghcr.io/christian-gennari/nostos:latest@sha256:39d062a24a3a6e68a6382e4eb745551a25c54a164c9095fcea3c0ef154ceb263
+    # upstream: ghcr.io/christian-gennari/nostos:latest@sha256:0a8322f7dd18f8b381f29cbd618b7409f0a46e21c6a45fe406dcf8fcc142eeaa
+    image: ghcr.io/christian-gennari/nostos:latest@sha256:0a8322f7dd18f8b381f29cbd618b7409f0a46e21c6a45fe406dcf8fcc142eeaa
     environment:
       - ASPNETCORE_ENVIRONMENT=Production
       - DataProtection__KeysPath=/data/keys
